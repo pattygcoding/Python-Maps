@@ -98,10 +98,6 @@ html[data-theme='light'] {
     margin: 0;
     color: rgb(var(--fg));
     background-color: rgb(var(--ink-950));
-    background-image:
-      radial-gradient(1100px 520px at 78% -8%, var(--glow-a), transparent 65%),
-      radial-gradient(900px 480px at 8% 108%, var(--glow-b), transparent 70%);
-    background-attachment: fixed;
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
   }
@@ -160,11 +156,6 @@ html[data-theme='light'] {
   border: 1px solid rgb(var(--line) / 0.09);
   border-radius: 14px;
   backdrop-filter: blur(6px);
-}
-
-.accent-dot::after {
-  content: '.';
-  color: rgb(var(--accent));
 }
 
 /* ---------------------------------------------------------------------------
