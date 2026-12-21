@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Code2, Moon, Sun } from 'lucide-svelte';
+  import { IconCode, IconMoon, IconSun } from '@tabler/icons-svelte';
   import { onMount } from 'svelte';
   import BootOverlay from './lib/components/BootOverlay.svelte';
   import CodeDrawer from './lib/components/CodeDrawer.svelte';
@@ -26,10 +26,9 @@
           <!--
             The portfolio escape hatch, matching the sibling subdomains byte for
             byte: same size, chrome, glyph and copy as Arcade-PG-Website's
-            app/app.html.  The paths are inlined rather than taken from
-            lucide-svelte because that package's current House glyph has been
-            redesigned, and a differently-shaped icon would defeat the point of
-            the button reading as the same control across the sites.  Opening in a
+            app/app.html.  The paths are inlined as the Tabler home outline so the button keeps the
+            same glyph as the other subdomains without loading an icon component
+            just for one control.  Opening in a
             new tab keeps a map that is mid-render from being thrown away.
           -->
           <a
@@ -51,10 +50,7 @@
               stroke-linecap="round"
               stroke-linejoin="round"
               aria-hidden="true"
-            >
-              <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" />
-              <polyline points="9 22 9 12 15 12 15 22" />
-            </svg>
+            ><path d="M5 12l-2 0l9 -9l9 9l-2 0" /> <path d="M5 12v7a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-7" /> <path d="M9 21v-6a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2v6" /></svg>
           </a>
 
           <div class="flex items-center gap-3">
@@ -75,9 +71,9 @@
             aria-label="Toggle colour theme"
           >
             {#if theme.value === 'dark'}
-              <Sun size={15} />
+              <IconSun size={15} />
             {:else}
-              <Moon size={15} />
+              <IconMoon size={15} />
             {/if}
           </button>
         </div>
@@ -118,7 +114,7 @@
         Boundaries — U.S. Census Bureau TIGERweb, Jan 2026 vintage
       </span>
       <button type="button" class="micro inline-flex items-center gap-2 text-fg-muted hover:text-accent" onclick={() => (showCode = !showCode)}>
-        <Code2 size={13} />
+        <IconCode size={13} />
         {showCode ? 'Hide' : 'View'} the Python
       </button>
     </div>

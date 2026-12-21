@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { AlertTriangle, FileCode2, ImageDown, Loader2 } from 'lucide-svelte';
+  import { IconAlertTriangle, IconFileCode2, IconPhotoDown, IconLoader2 } from '@tabler/icons-svelte';
   import type { Studio } from '../studio.svelte';
 
   const { studio }: { studio: Studio } = $props();
@@ -32,7 +32,7 @@
         onclick={() => studio.download('png')}
         title="Download a 300 dpi PNG"
       >
-        <ImageDown size={14} /> PNG · 300&nbsp;dpi
+        <IconPhotoDown size={14} /> PNG · 300&nbsp;dpi
       </button>
       <button
         type="button"
@@ -41,7 +41,7 @@
         onclick={() => studio.download('svg')}
         title="Download the vector SVG"
       >
-        <FileCode2 size={14} /> SVG
+        <IconFileCode2 size={14} /> SVG
       </button>
     </div>
   </div>
@@ -62,7 +62,7 @@
         class="absolute inset-0 grid place-items-center rounded-xl bg-ink-950/55 backdrop-blur-[2px]"
       >
         <span class="micro flex items-center gap-2 text-fg-soft">
-          <Loader2 size={14} class="animate-spin" />
+          <IconLoader2 size={14} class="animate-spin" />
           {studio.phase === 'exporting' ? 'Exporting…' : 'Running Python…'}
         </span>
       </div>
@@ -72,7 +72,7 @@
   {#if unmatched.length > 0}
     <div class="rounded-xl border border-amber-500/30 bg-amber-500/5 p-3">
       <p class="micro m-0 flex items-center gap-2 font-bold text-amber-400">
-        <AlertTriangle size={13} /> {unmatched.length} county
+        <IconAlertTriangle size={13} /> {unmatched.length} county
         {unmatched.length === 1 ? 'name' : 'names'} matched nothing
       </p>
       <p class="mt-1.5 mb-0 font-mono text-[0.72rem] leading-relaxed text-fg-soft">
@@ -87,7 +87,7 @@
   {#if studio.failure && studio.probe}
     <div class="rounded-xl border border-red-500/30 bg-red-500/5 p-3">
       <p class="micro m-0 flex items-center gap-2 font-bold text-red-400">
-        <AlertTriangle size={13} /> Python raised an exception
+        <IconAlertTriangle size={13} /> Python raised an exception
       </p>
       <pre
         class="mt-2 mb-0 max-h-52 overflow-auto whitespace-pre-wrap font-mono text-[0.72rem] leading-relaxed text-fg-soft">{studio.failure.traceback ??

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Trash2 } from 'lucide-svelte';
+  import { IconTrash } from '@tabler/icons-svelte';
   import { COLOR_PRESETS } from '../studio.svelte';
   import type { RuleGroup, RuleSpec } from '../types';
 
@@ -42,7 +42,7 @@
       title="Remove this highlight group"
       aria-label="Remove this highlight group"
     >
-      <Trash2 size={14} />
+      <IconTrash size={14} />
     </button>
   </div>
 

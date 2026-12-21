@@ -1,7 +1,7 @@
 <script lang="ts">
   import hljs from 'highlight.js/lib/core';
   import python from 'highlight.js/lib/languages/python';
-  import { Check, ChevronDown, Copy } from 'lucide-svelte';
+  import { IconCheck, IconChevronDown, IconCopy } from '@tabler/icons-svelte';
   import type { Studio } from '../studio.svelte';
 
   hljs.registerLanguage('python', python);
@@ -38,7 +38,7 @@
           onclick={() => (open = !open)}
           aria-expanded={open}
         >
-          <ChevronDown
+          <IconChevronDown
             size={15}
             class="text-fg-muted transition-transform {open ? 'rotate-180' : ''}"
           />
@@ -55,9 +55,9 @@
           </span>
           <button type="button" class="btn" onclick={copyScript}>
             {#if copied}
-              <Check size={14} /> Copied
+              <IconCheck size={14} /> Copied
             {:else}
-              <Copy size={14} /> Copy Python
+              <IconCopy size={14} /> Copy Python
             {/if}
           </button>
         </div>

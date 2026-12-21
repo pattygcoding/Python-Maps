@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { AlertTriangle, Check } from 'lucide-svelte';
+  import { IconAlertTriangle, IconCheck } from '@tabler/icons-svelte';
   import type { Studio } from '../studio.svelte';
 
   const { studio }: { studio: Studio } = $props();
@@ -40,7 +40,7 @@
       {#if studio.phase === 'failed'}
         <div class="mt-5 rounded-lg border border-red-500/30 bg-red-500/5 p-3">
           <div class="flex items-start gap-2 text-[0.78rem] text-fg-soft">
-            <AlertTriangle size={14} class="mt-0.5 flex-none text-red-400" />
+            <IconAlertTriangle size={14} class="mt-0.5 flex-none text-red-400" />
             <span>{studio.failure?.message}</span>
           </div>
         </div>
@@ -72,7 +72,7 @@
                   : 'border-line/20 text-transparent'}"
             >
               {#if done}
-                <Check size={10} strokeWidth={3} />
+                <IconCheck size={10} stroke={3} />
               {:else if active}
                 <span class="h-1.5 w-1.5 animate-pulse rounded-full bg-accent"></span>
               {/if}

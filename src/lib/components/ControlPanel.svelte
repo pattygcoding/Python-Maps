@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { Frame, Globe2, Layers, Palette, Play, Plus, RefreshCw, Type } from 'lucide-svelte';
+  import { IconFrame, IconWorld, IconStack2, IconPalette, IconPlayerPlay, IconPlus, IconRefresh, IconTypography } from '@tabler/icons-svelte';
   import type { Studio } from '../studio.svelte';
   import RuleRow from './RuleRow.svelte';
 
@@ -10,7 +10,7 @@
   <!-- Scope ---------------------------------------------------------------- -->
   <section>
     <h2 class="micro m-0 flex items-center gap-2 font-bold text-accent">
-      <Layers size={13} /> Scope
+      <IconStack2 size={13} /> Scope
     </h2>
 
     <div class="mt-3 grid grid-cols-2 gap-1.5 rounded-xl border border-line/10 bg-console/50 p-1">
@@ -54,10 +54,10 @@
   <section>
     <div class="flex items-center justify-between gap-3">
       <h2 class="micro m-0 flex items-center gap-2 font-bold text-accent">
-        <Palette size={13} /> Highlight groups
+        <IconPalette size={13} /> Highlight groups
       </h2>
       <button type="button" class="btn btn-icon" onclick={() => studio.addGroup()} title="Add a highlight group">
-        <Plus size={14} />
+        <IconPlus size={14} />
       </button>
     </div>
 
@@ -127,7 +127,7 @@
 
   <!-- Typography --------------------------------------------------------- -->
   <section>
-    <h2 class="micro m-0 flex items-center gap-2 font-bold text-accent"><Type size={13} /> Labels &amp; typography</h2>
+    <h2 class="micro m-0 flex items-center gap-2 font-bold text-accent"><IconTypography size={13} /> Labels &amp; typography</h2>
 
     <label class="mt-3 block">
       <span class="micro text-fg-muted">Title</span>
@@ -190,7 +190,7 @@
   <!-- Projection ---------------------------------------------------------- -->
   <section>
     <h2 class="micro m-0 flex items-center gap-2 font-bold text-accent">
-      <Globe2 size={13} /> Projection
+      <IconWorld size={13} /> Projection
     </h2>
     <div class="mt-3 space-y-1.5">
       {#each studio.projections as option (option.id)}
@@ -223,7 +223,7 @@
   <!-- Figure -------------------------------------------------------------- -->
   <section>
     <h2 class="micro m-0 flex items-center gap-2 font-bold text-accent">
-      <Frame size={13} /> Figure
+      <IconFrame size={13} /> Figure
     </h2>
     <div class="mt-3 grid grid-cols-2 gap-3">
       <label class="block">
@@ -243,9 +243,9 @@
       onclick={() => studio.render()}
     >
       {#if studio.phase === 'rendering'}
-        <RefreshCw size={14} class="animate-spin" /> Rendering in Python…
+        <IconRefresh size={14} class="animate-spin" /> Rendering in Python…
       {:else}
-        <Play size={14} /> Generate map
+        <IconPlayerPlay size={14} /> Generate map
       {/if}
     </button>
 
