@@ -50,8 +50,9 @@ html[data-theme='light'] {
   --hint: 154 163 175;
   --console: 238 241 240;
   --line: 15 23 34;
-  --accent: 12 150 106;
-  --sel-bg: rgba(12, 150, 106, 0.2);
+  --accent: 9 122 86;
+  --on-accent: 255 255 255;
+  --sel-bg: rgba(9, 122, 86, 0.2);
   --sel-fg: #0b1015;
   --glow-a: rgba(12, 150, 106, 0.1);
   --glow-b: rgba(96, 132, 196, 0.12);
@@ -321,6 +322,14 @@ input[type='checkbox'] {
 .btn-icon {
   padding: 0.45rem;
   border-radius: 8px;
+}
+@media (pointer: coarse), (max-width: 640px) {
+  .btn {
+    min-height: 44px;
+  }
+  .btn-icon {
+    min-width: 44px;
+  }
 }
 
 /* ---------------------------------------------------------------------------
