@@ -62,7 +62,7 @@
     {/each}
     <input
       type="text"
-      class="ctl ml-auto w-24 font-mono text-[11px]"
+      class="ctl ml-auto w-24 text-[11px] tabular-nums"
       value={group.color}
       oninput={(event) => onUpdate({ color: (event.currentTarget as HTMLInputElement).value })}
       aria-label="Highlight colour hex value"

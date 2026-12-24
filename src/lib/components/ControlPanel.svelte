@@ -42,7 +42,7 @@
     {:else}
       <p class="mt-3 mb-0 text-[0.75rem] leading-relaxed text-fg-dim">
         Every county in the Lower 48. Add a two-letter code after a name
-        (e.g. <span class="font-mono text-fg-muted">Greenville, SC</span>) because county
+        (e.g. <span class="text-fg-muted">Greenville, SC</span>) because county
         names repeat across states.
       </p>
     {/if}

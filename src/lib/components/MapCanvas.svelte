@@ -75,7 +75,7 @@
         <IconAlertTriangle size={13} /> {unmatched.length} county
         {unmatched.length === 1 ? 'name' : 'names'} matched nothing
       </p>
-      <p class="mt-1.5 mb-0 font-mono text-[0.72rem] leading-relaxed text-fg-soft">
+      <p class="mt-1.5 mb-0 text-[0.72rem] leading-relaxed text-fg-soft">
         {unmatched.join(', ')}
       </p>
       <p class="mt-1.5 mb-0 text-[0.72rem] text-fg-dim">

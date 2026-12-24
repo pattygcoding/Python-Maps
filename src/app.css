@@ -5,7 +5,7 @@
    ---------------------------------------------------------------------------
    Token values are taken from the arcade site (Arcade-PG-Website/src/styles.css)
    so the two properties read as one family: a navy canvas, a mint accent, Geologica
-   for prose and Spline Sans Mono for small uppercase labels.  Dark is the default
+   for all text; mono only for real code output.  Dark is the default
    and [data-theme="light"] overrides every channel, so flipping one attribute on
    <html> re-themes the whole application.
 --------------------------------------------------------------------------- */
@@ -83,7 +83,7 @@ html[data-theme='light'] {
   --color-mint-600: #4fb894;
 
   --font-sans: 'Geologica', ui-sans-serif, system-ui, sans-serif;
-  --font-mono: 'Spline Sans Mono', ui-monospace, SFMono-Regular, monospace;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
 }
 
 /* Theme-aware variants, so a few spots can branch without extra markup. */
@@ -145,9 +145,7 @@ html[data-theme='light'] {
 
 /* Small uppercase mono label: the brand's micro-typography voice. */
 .micro {
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
-  text-transform: uppercase;
-  letter-spacing: 0.18em;
+  font-family: var(--font-sans);
   font-size: 10px;
   line-height: 1.4;
 }
@@ -191,7 +189,7 @@ html[data-theme='light'] {
 textarea.ctl {
   resize: vertical;
   min-height: 4.25rem;
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 0.75rem;
   line-height: 1.6;
 }
@@ -381,7 +379,7 @@ input[type='checkbox'] {
 .code-surface {
   background: rgb(var(--console));
   color: rgb(var(--fg-soft));
-  font-family: 'Spline Sans Mono', ui-monospace, monospace;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   font-size: 12px;
   line-height: 1.65;
   tab-size: 4;
